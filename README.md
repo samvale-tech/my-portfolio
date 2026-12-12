@@ -1,4 +1,4 @@
-# my-portfolio
+# My new portfolio
 
 This is **my portfolio**, where I share my passions and some stuff about me! It's pretty *awesome*!
 
