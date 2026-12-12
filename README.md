@@ -1,6 +1,6 @@
 # my-portfolio
 
-My first time making a portfolio website, you can check it out here: 
+My first time making a portfolio website, you can check it out here:
+https://samvale-tech.github.io/my-portfolio/
 
-Here's what it looks like:
 
