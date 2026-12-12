@@ -1,6 +1,9 @@
 # my-portfolio
 
-My first time making a portfolio website, you can check it out here:
-https://samvale-tech.github.io/my-portfolio/
+This is my portfolio, where I share my passions and some stuff about me!
+
+It's my first time making a portfolio website, and you can check it out here: https://samvale-tech.github.io/my-portfolio/
+
+It's my first project and I made it with html and tailwind on Code-OSS. 
 
 
